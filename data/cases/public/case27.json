@@ -1,0 +1,150 @@
+{
+  "case_id": "case27",
+  "solvent": "CDCl3",
+  "h1": [
+    {
+      "shift": 4.72,
+      "multiplicity": "q",
+      "integration": "1H"
+    },
+    {
+      "shift": 6.51,
+      "multiplicity": "dd",
+      "integration": "1H"
+    },
+    {
+      "shift": 7.3,
+      "multiplicity": "d",
+      "integration": "1H"
+    },
+    {
+      "shift": 1.75,
+      "multiplicity": "d",
+      "integration": "3H"
+    },
+    {
+      "shift": 2.3,
+      "multiplicity": "d",
+      "integration": "3H"
+    },
+    {
+      "shift": 2.37,
+      "multiplicity": "s",
+      "integration": "3H"
+    },
+    {
+      "shift": 3.75,
+      "multiplicity": "s",
+      "integration": "3H"
+    }
+  ],
+  "c13": [
+    {
+      "shift": 51.2
+    },
+    {
+      "shift": 58.1
+    },
+    {
+      "shift": 122.1
+    },
+    {
+      "shift": 124.3
+    },
+    {
+      "shift": 126.0
+    },
+    {
+      "shift": 171.4
+    },
+    {
+      "shift": 18.1
+    },
+    {
+      "shift": 12.5
+    },
+    {
+      "shift": 194.0
+    },
+    {
+      "shift": 28.1
+    },
+    {
+      "shift": 53.0
+    }
+  ],
+  "hsqc": [
+    [
+      7.3,
+      126.0
+    ],
+    [
+      6.51,
+      122.1
+    ],
+    [
+      4.72,
+      51.2
+    ],
+    [
+      3.75,
+      53.0
+    ],
+    [
+      2.37,
+      28.1
+    ],
+    [
+      2.3,
+      12.5
+    ],
+    [
+      1.75,
+      18.1
+    ]
+  ],
+  "hmbc": [
+    [
+      3.75,
+      171.4
+    ],
+    [
+      2.37,
+      194.0
+    ],
+    [
+      2.37,
+      124.3
+    ],
+    [
+      2.3,
+      124.3
+    ],
+    [
+      2.3,
+      122.1
+    ],
+    [
+      1.75,
+      171.4
+    ],
+    [
+      1.75,
+      53.0
+    ]
+  ],
+  "cosy": [
+    [
+      7.3,
+      6.51
+    ],
+    [
+      6.51,
+      2.3
+    ],
+    [
+      4.72,
+      1.75
+    ]
+  ]
+}

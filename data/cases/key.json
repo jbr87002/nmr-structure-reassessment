@@ -1,0 +1,322 @@
+[
+  {
+    "case_id": "case01",
+    "compound": 23,
+    "evidence_tier": "Moderate",
+    "published_smiles": "C/C=C(/C)CCC(=O)C(=O)[C@H](C)NC(=O)c1c(O)cc(C)c2c1S2",
+    "proposed_smiles": "C/C=C(/C)CCC(=O)C(C)C(=O)c1c(C)cc(O)c2c(=O)[nH]sc12",
+    "published_formula": "C18H21NO4S",
+    "proposed_formula": "C18H21NO4S",
+    "candidates_identical": false
+  },
+  {
+    "case_id": "case03",
+    "compound": 4,
+    "evidence_tier": "Strong",
+    "published_smiles": "NC1=CC=C(C=O)CN1",
+    "proposed_smiles": "O=Cc1ccc(CO)o1",
+    "published_formula": "C6H8N2O",
+    "proposed_formula": "C6H6O3",
+    "candidates_identical": false
+  },
+  {
+    "case_id": "case04",
+    "compound": 10,
+    "evidence_tier": "Retained",
+    "published_smiles": "CCC12ON1C1CC3(C(=O)N(OC)c4ccccc43)C3OCC1C2C3O",
+    "proposed_smiles": "CCC1=[N+]([O-])C2CC3(C(=O)N(OC)c4ccccc43)C3OCC2C1C3O",
+    "published_formula": "C19H22N2O5",
+    "proposed_formula": "C19H22N2O5",
+    "candidates_identical": false
+  },
+  {
+    "case_id": "case05",
+    "compound": 17,
+    "evidence_tier": "Moderate",
+    "published_smiles": "C=C1CC[C@H]2C(C)=CCC(C(C)C)=C[C@@H]12",
+    "proposed_smiles": "C=C1CCC2OC1/C=C(/C(C)C)C/C=C\\2C",
+    "published_formula": "C15H22",
+    "proposed_formula": "C15H22O",
+    "candidates_identical": false
+  },
+  {
+    "case_id": "case06",
+    "compound": 2,
+    "evidence_tier": "Unresolved",
+    "published_smiles": "COC1=Cc2cocc2COC1=O",
+    "proposed_smiles": "COC(=O)C1=Cc2cocc2CO1",
+    "published_formula": "C9H8O4",
+    "proposed_formula": "C9H8O4",
+    "candidates_identical": false
+  },
+  {
+    "case_id": "case07",
+    "compound": 6,
+    "evidence_tier": "Strong",
+    "published_smiles": "COc1cc(O)ccc1-c1ccc(O)cc1OC",
+    "proposed_smiles": "COc1cc(-c2ccc(O)cc2)cc(OC)c1O",
+    "published_formula": "C14H14O4",
+    "proposed_formula": "C14H14O4",
+    "candidates_identical": false
+  },
+  {
+    "case_id": "case08",
+    "compound": 21,
+    "evidence_tier": "Strong",
+    "published_smiles": "O=C1O[C@H](CO)[C@@H](c2ccc(O)cc2)/C1=C1/C=C(O)C(O)=C1O",
+    "proposed_smiles": "O=C1O[C@H](CO)[C@@H](c2ccc(O)cc2)c2c1cc(O)c(O)c2O",
+    "published_formula": "C16H14O7",
+    "proposed_formula": "C16H14O7",
+    "candidates_identical": false
+  },
+  {
+    "case_id": "case09",
+    "compound": 19,
+    "evidence_tier": "Strong",
+    "published_smiles": "CC1(C)OCCC2(O)Oc3ccccc3N=C12",
+    "proposed_smiles": "CC1(C)OCCc2c1[nH]c1ccccc21",
+    "published_formula": "C13H15NO3",
+    "proposed_formula": "C13H15NO",
+    "candidates_identical": false
+  },
+  {
+    "case_id": "case10",
+    "compound": 24,
+    "evidence_tier": "Unresolved",
+    "published_smiles": "C/C=C/c1cc(OC)c2c(c1)[C@@H](CO)[C@H](c1ccc(O)c(OC)c1)O2",
+    "proposed_smiles": "C/C=C/c1cc(OC)c2c(c1)[C@@H](CO)[C@H](c1cc(O)cc(OC)c1)O2",
+    "published_formula": "C20H22O5",
+    "proposed_formula": "C20H22O5",
+    "candidates_identical": false
+  },
+  {
+    "case_id": "case12",
+    "compound": 28,
+    "evidence_tier": "Strong",
+    "published_smiles": "CCOCCC1=C(C)[C@@H](O)[C@@H](O)CC1(C)C",
+    "proposed_smiles": "CCO[C@@H]1C(C)=C(CCO)C(C)(C)C[C@@H]1O",
+    "published_formula": "C13H24O3",
+    "proposed_formula": "C13H24O3",
+    "candidates_identical": false
+  },
+  {
+    "case_id": "case13",
+    "compound": 25,
+    "evidence_tier": "Strong",
+    "published_smiles": "CC(C)(O)[C@H]1[C@H](O)[C@H]2CC[C@]2(C)C(=O)CC[C@]1(C)O",
+    "proposed_smiles": "CC(C)(O)C1CCC2(C)C(=O)CCC(C)(O)C2C1O",
+    "published_formula": "C15H26O4",
+    "proposed_formula": "C15H26O4",
+    "candidates_identical": false
+  },
+  {
+    "case_id": "case14",
+    "compound": 8,
+    "evidence_tier": "Unresolved",
+    "published_smiles": "C=C1C[C@@H]2OC(=O)[C@@H](C)[C@H]2[C@@](CC(=O)O)(C(=O)O)[C@H]1CC/C(C)=C/C(=O)OC",
+    "proposed_smiles": "C=C1C[C@@H]2OC(=O)[C@](CC(=O)O)([C@@H]1CC/C(C)=C/C(=O)OC)[C@H]2C(C)C(=O)O",
+    "published_formula": "C20H26O8",
+    "proposed_formula": "C20H26O8",
+    "candidates_identical": false
+  },
+  {
+    "case_id": "case15",
+    "compound": 26,
+    "evidence_tier": "Strong",
+    "published_smiles": "CC#CC/C(O)=C/c1ccccc1C(=O)O",
+    "proposed_smiles": "CC#CCc1cc2ccccc2c(=O)o1",
+    "published_formula": "C13H12O3",
+    "proposed_formula": "C13H10O2",
+    "candidates_identical": false
+  },
+  {
+    "case_id": "case16",
+    "compound": 1,
+    "evidence_tier": "Strong",
+    "published_smiles": "O=C1NCC(O)CCC1O",
+    "proposed_smiles": "O=C(O)[C@@H]1CC[C@@H](O)CN1",
+    "published_formula": "C6H11NO3",
+    "proposed_formula": "C6H11NO3",
+    "candidates_identical": false
+  },
+  {
+    "case_id": "case17",
+    "compound": 27,
+    "evidence_tier": "Moderate",
+    "published_smiles": "CC(=O)OC(CC=C(C)C)C1=CC(=O)C(C)=C1",
+    "proposed_smiles": "CC(=O)OC(CC=C(C)C)C1=CC(=O)C=C(C)C1=O",
+    "published_formula": "C14H18O3",
+    "proposed_formula": "C15H18O4",
+    "candidates_identical": false
+  },
+  {
+    "case_id": "case18",
+    "compound": 3,
+    "evidence_tier": "Strong",
+    "published_smiles": "CC1(O)/C=C(/C(C)(C)C)C(=O)/C2=C/C(C)(O)/C=C(/C(C)(C)C)C(=O)/C(=C/1)C2",
+    "proposed_smiles": "CC(C)(C)C1=C[C@@](C)(O)C=C(CC2=C[C@@](C)(O)C=C(C(C)(C)C)C2=O)C1=O",
+    "published_formula": "C23H32O4",
+    "proposed_formula": "C23H32O4",
+    "candidates_identical": false
+  },
+  {
+    "case_id": "case19",
+    "compound": 15,
+    "evidence_tier": "Strong",
+    "published_smiles": "O=C(O)[C@@]12C[C@@H](O)[C@H](O)[C@@H](C1)O2",
+    "proposed_smiles": "O=C(O)[C@]1(O)C[C@@H](O)[C@@H](O)[C@H](O)C1",
+    "published_formula": "C7H10O5",
+    "proposed_formula": "C7H12O6",
+    "candidates_identical": false
+  },
+  {
+    "case_id": "case20",
+    "compound": 11,
+    "evidence_tier": "Strong",
+    "published_smiles": "O=c1cc2occ1OOC2",
+    "proposed_smiles": "O=c1cc(CO)occ1O",
+    "published_formula": "C6H4O4",
+    "proposed_formula": "C6H6O4",
+    "candidates_identical": false
+  },
+  {
+    "case_id": "case21",
+    "compound": 18,
+    "evidence_tier": "Strong",
+    "published_smiles": "CC1=C2C=C(C(C)C)C(O)=CC(C)(O2)C(=O)C(O)=C1",
+    "proposed_smiles": "Cc1cc2c(cc1O)C(C)(O)C(=O)C=C2C(C)C",
+    "published_formula": "C15H18O4",
+    "proposed_formula": "C15H18O3",
+    "candidates_identical": false
+  },
+  {
+    "case_id": "case22",
+    "compound": 7,
+    "evidence_tier": "Strong",
+    "published_smiles": "COc1ccc(CC[C@H](O)c2ccc(O)cc2)c(O)c1",
+    "proposed_smiles": "COc1ccc2c(c1)OC(c1ccc(O)cc1)CC2",
+    "published_formula": "C16H18O4",
+    "proposed_formula": "C16H16O3",
+    "candidates_identical": false
+  },
+  {
+    "case_id": "case23",
+    "compound": 13,
+    "evidence_tier": "Retained",
+    "published_smiles": "COc1cc(C)c2c(oc3c(C(C)=O)c(OC)cc(C)c32)c1C(C)=O",
+    "proposed_smiles": "COc1cc(C)c2c(oc3c(OC)c(C(C)=O)cc(C)c32)c1C(C)=O",
+    "published_formula": "C20H20O5",
+    "proposed_formula": "C20H20O5",
+    "candidates_identical": false
+  },
+  {
+    "case_id": "case24",
+    "compound": 5,
+    "evidence_tier": "Retained",
+    "published_smiles": "COc1cc(O)c2c(=O)n3ccc4cccc(c2c1)c43",
+    "proposed_smiles": "COc1cc(O)c2c(=O)n3ccc4cccc(c2c1)c43",
+    "published_formula": "C16H11NO3",
+    "proposed_formula": "C16H11NO3",
+    "candidates_identical": true
+  },
+  {
+    "case_id": "case25",
+    "compound": 14,
+    "evidence_tier": "Moderate",
+    "published_smiles": "Cc1c2c(=O)c3ccccc3nc-2c2nn1c1ccccc21",
+    "proposed_smiles": "CC1=C2C(=O)c3ccccc3N=C2c2c3ccccc3[n-][n+]21",
+    "published_formula": "C18H11N3O",
+    "proposed_formula": "C18H11N3O",
+    "candidates_identical": false
+  },
+  {
+    "case_id": "case26",
+    "compound": 20,
+    "evidence_tier": "Moderate",
+    "published_smiles": "COC1=C(O)C(=O)CC(C)(O)C1=O",
+    "proposed_smiles": "COC1=C(O)C(=O)C(C)(O)CC1=O",
+    "published_formula": "C8H10O5",
+    "proposed_formula": "C8H10O5",
+    "candidates_identical": false
+  },
+  {
+    "case_id": "case27",
+    "compound": 9,
+    "evidence_tier": "Strong",
+    "published_smiles": "COC1=CC(C(C)=O)=CN(C)C12OC2C",
+    "proposed_smiles": "COC(=O)C(C)n1cc(C)c(C(C)=O)c1",
+    "published_formula": "C11H15NO3",
+    "proposed_formula": "C11H15NO3",
+    "candidates_identical": false
+  },
+  {
+    "case_id": "case28",
+    "compound": 22,
+    "evidence_tier": "Moderate",
+    "published_smiles": "C/C1=C/C(O)C(O)/C(C=O)=C\\CC(=O)C(C)(C)CC1",
+    "proposed_smiles": "C/C1=C/C(O)C(O)/C(C=O)=C\\CC(C)(C)C(=O)CC1",
+    "published_formula": "C15H22O4",
+    "proposed_formula": "C15H22O4",
+    "candidates_identical": false
+  },
+  {
+    "case_id": "case29",
+    "compound": 16,
+    "evidence_tier": "Strong",
+    "published_smiles": "COc1nc2c3cc4c(cc3ccc2c2c(OC)cc3c(c12)OCO3)OCO4",
+    "proposed_smiles": "COc1cc2c(c3c(=O)n(C)c4c5cc6c(cc5ccc4c13)OCO6)OCO2",
+    "published_formula": "C21H15NO6",
+    "proposed_formula": "C21H15NO6",
+    "candidates_identical": false
+  },
+  {
+    "case_id": "case30",
+    "compound": 12,
+    "evidence_tier": "Unresolved",
+    "published_smiles": "COC(=O)[C@H]1C[C@]2([C@@H](C)O)C=CCN(CCc3c1[nH]c1ccccc31)C2=O",
+    "proposed_smiles": "COC(=O)[C@H]1C[C@]2([C@@H](C)O)C=CC(=O)N(CCc3c1[nH]c1ccccc31)C2",
+    "published_formula": "C21H24N2O4",
+    "proposed_formula": "C21H24N2O4",
+    "candidates_identical": false
+  },
+  {
+    "case_id": "case32",
+    "compound": 31,
+    "evidence_tier": "Strong",
+    "published_smiles": "COc1cc(O)c2c(c1)[C@]1(OC2=O)C(C)=CC(=O)C[C@@H]1O",
+    "proposed_smiles": "COc1cc(O)c2c(c1)[C@]1(CC(O)C(=O)C=C1C)OC2=O",
+    "published_formula": "C15H14O6",
+    "proposed_formula": "C15H14O6",
+    "candidates_identical": false
+  },
+  {
+    "case_id": "case33",
+    "compound": 32,
+    "evidence_tier": "Strong",
+    "published_smiles": "C=C1C(=O)O[C@@H]2C[C@]3(C)[C@H](O)CC(OC(C)=O)[C@H](C)[C@H]3C[C@H]12",
+    "proposed_smiles": "C=C1C(=O)O[C@H]2C[C@H](C)C3[C@@H](OC(C)=O)CC(O)[C@@]3(C)C[C@H]12",
+    "published_formula": "C17H24O5",
+    "proposed_formula": "C17H24O5",
+    "candidates_identical": false
+  },
+  {
+    "case_id": "case34",
+    "compound": 30,
+    "evidence_tier": "Strong",
+    "published_smiles": "COC(=O)[C@H]1CC(=O)[C@H](C(=O)COC(=O)c2ccccc2)O1",
+    "proposed_smiles": "COC(=O)CC1OC(COC(=O)c2ccccc2)=CC1=O",
+    "published_formula": "C15H14O7",
+    "proposed_formula": "C15H14O6",
+    "candidates_identical": false
+  },
+  {
+    "case_id": "case35",
+    "compound": 29,
+    "evidence_tier": "Strong",
+    "published_smiles": "COC(=O)[C@H]1CC(=O)[C@H](C(=O)CO)O1",
+    "proposed_smiles": "COC(=O)CC1OC(CO)=CC1=O",
+    "published_formula": "C8H10O6",
+    "proposed_formula": "C8H10O5",
+    "candidates_identical": false
+  }
+]

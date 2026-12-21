@@ -1,0 +1,65 @@
+{
+ "rows_searched": {
+  "train": 951047,
+  "val": 118367,
+  "test": 118401,
+  "df_C_H_merged_NMR_unique": 1187815
+ },
+ "natural_product_research_rows": 0,
+ "hits": [
+  {
+   "split": "df_C_H_merged_NMR_unique",
+   "source": "10.1039_c4ob01759e",
+   "smiles": "O=Cc1ccc(CO)o1",
+   "case_id": "case03",
+   "compound": 4,
+   "structure": "proposed",
+   "level": "exact"
+  },
+  {
+   "split": "train",
+   "source": "10.1039_c4ob01759e",
+   "smiles": "O=Cc1ccc(CO)o1",
+   "case_id": "case03",
+   "compound": 4,
+   "structure": "proposed",
+   "level": "exact"
+  },
+  {
+   "split": "df_C_H_merged_NMR_unique",
+   "source": "10.1002_adsc.201900839",
+   "smiles": "COc1cc(-c2ccc(O)cc2)cc(OC)c1O",
+   "case_id": "case07",
+   "compound": 6,
+   "structure": "proposed",
+   "level": "exact"
+  },
+  {
+   "split": "train",
+   "source": "10.1002_adsc.201900839",
+   "smiles": "COc1cc(-c2ccc(O)cc2)cc(OC)c1O",
+   "case_id": "case07",
+   "compound": 6,
+   "structure": "proposed",
+   "level": "exact"
+  },
+  {
+   "split": "df_C_H_merged_NMR_unique",
+   "source": "10.1002_anie.202015175",
+   "smiles": "CC1(C)OCCc2c1[nH]c1ccccc21",
+   "case_id": "case09",
+   "compound": 19,
+   "structure": "proposed",
+   "level": "exact"
+  },
+  {
+   "split": "train",
+   "source": "10.1002_anie.202015175",
+   "smiles": "CC1(C)OCCc2c1[nH]c1ccccc21",
+   "case_id": "case09",
+   "compound": 19,
+   "structure": "proposed",
+   "level": "exact"
+  }
+ ]
+}

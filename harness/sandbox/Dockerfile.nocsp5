@@ -1,0 +1,13 @@
+# syntax=docker/dockerfile:1
+# Ablation image: the GPT-6.1 Sol image without CSP5 and nmr-score. RDKit, surge
+# and everything else are unchanged.
+# Build after reassess-sandbox:codex-0.159.0:
+#   docker build -f sandbox/Dockerfile.nocsp5 -t reassess-sandbox:codex-0.159.0-nocsp5 sandbox
+FROM reassess-sandbox:codex-0.159.0
+USER root
+RUN pip uninstall -y csp5 torch \
+  && rm -f /usr/local/bin/nmr-score \
+  && rm -rf /opt/csp5-models
+ENV CSP5_MODEL_CACHE_DIR=
+USER agent
+WORKDIR /work

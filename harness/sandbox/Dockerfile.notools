@@ -1,0 +1,13 @@
+# syntax=docker/dockerfile:1
+# Ablation image: the GPT-6.1 Sol image without the chemistry tools. Everything
+# else (Codex 0.159.0, Python, NumPy, SciPy, pandas, user, layout) is unchanged.
+# Build after reassess-sandbox:codex-0.159.0:
+#   docker build -f sandbox/Dockerfile.notools -t reassess-sandbox:codex-0.159.0-notools sandbox
+FROM reassess-sandbox:codex-0.159.0
+USER root
+RUN pip uninstall -y csp5 rdkit torch \
+  && rm -f /usr/local/bin/nmr-score /usr/local/bin/surge \
+  && rm -rf /opt/csp5-models
+ENV CSP5_MODEL_CACHE_DIR=
+USER agent
+WORKDIR /work

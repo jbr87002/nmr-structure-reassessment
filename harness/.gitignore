@@ -1,0 +1,22 @@
+# Run outputs (large)
+runs/
+
+# Credentials
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS
+.DS_Store
+
+# Locally built CSP5 wheels for sandbox images (optional; see sandbox/Dockerfile)
+sandbox/wheels/*.whl
+sandbox/wheels/*.tar.gz
+
+# Third-party baseline code, weights and pages (see baselines/prism/setup.sh)
+baselines/*/vendor/
+baselines/*/.venv/

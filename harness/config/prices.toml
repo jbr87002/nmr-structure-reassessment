@@ -1,0 +1,104 @@
+# API list prices used by `reassess cost`, in US dollars per million tokens.
+#
+# Every run is costed at these prices, however it was billed, so that all runs
+# are on one footing: the cost of the same tokens through each provider's API.
+#
+# Retrieved 2026-10-01 (Claude prices checked again 2026-10-08) from
+#   https://platform.claude.com/docs/en/about-claude/pricing
+#   https://developers.openai.com/api/docs/pricing
+#   https://api-docs.deepseek.com/quick_start/pricing
+
+retrieved = "2026-10-01"
+
+# Claude: base input, 5-minute and 1-hour cache writes, cache reads, output.
+# Claude Code writes its prompt cache with the 1-hour lifetime.
+[claude.claude-opus-5-5]
+input = 4.00
+cache_write_5m = 5.00
+cache_write_1h = 8.00
+cache_read = 0.20
+output = 20.00
+
+[claude.claude-sonnet-5-5]
+input = 2.00
+cache_write_5m = 2.50
+cache_write_1h = 4.00
+cache_read = 0.10
+output = 10.00
+
+# Haiku 5.5 is priced by prompt length: a request whose prompt (input, cache
+# reads and cache writes) exceeds long_prompt_above tokens is billed entirely
+# at the long_* rates.
+[claude.claude-haiku-5-5]
+input = 0.10
+cache_write_5m = 0.125
+cache_write_1h = 0.20
+cache_read = 0.01
+output = 0.50
+long_prompt_above = 100000
+long_input = 0.50
+long_cache_write_5m = 0.625
+long_cache_write_1h = 1.00
+long_cache_read = 0.05
+long_output = 2.50
+
+# OpenAI: a request whose input exceeds long_context_above tokens is billed
+# entirely at the long-context rates.
+[openai.gpt-6-astra]
+input = 10.00
+cache_read = 1.00
+output = 50.00
+long_input = 20.00
+long_cache_read = 2.00
+cache_write = 25.00
+long_output = 75.00
+
+[openai."gpt-6.1-sol"]
+input = 2.00
+cache_read = 0.10
+output = 10.00
+long_input = 4.00
+long_cache_read = 0.20
+cache_write = 5.00
+long_output = 15.00
+
+[openai.gpt-6-sol]
+input = 2.00
+cache_read = 0.20
+output = 10.00
+long_input = 4.00
+long_cache_read = 0.40
+cache_write = 5.00
+long_output = 15.00
+
+[openai.gpt-6-luna]
+input = 0.10
+cache_read = 0.01
+output = 0.50
+long_input = 0.20
+long_cache_read = 0.02
+cache_write = 0.25
+long_output = 0.75
+
+[openai_long_context]
+long_context_above = 272000
+
+# DeepSeek: peak rates. Off-peak rates are half. Peak hours are 01:00-04:00
+# and 06:00-10:00 UTC, Monday to Friday, except Chinese public holidays, which
+# are listed below.
+[deepseek.deepseek-flash]
+input = 0.30
+cache_read = 0.006
+output = 1.20
+peak_hours_utc = [[1, 4], [6, 10]]
+# Chinese public holidays (off-peak all day), from the State Council notice for
+# 2026: National Day, 1-7 October.
+holidays = ["2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-05", "2026-10-06", "2026-10-07"]
+
+# DeepInfra (https://deepinfra.com/deepseek-ai/DeepSeek-V4.1-Flash, 5 November
+# 2026): standard tier, list prices before the 30% promotional discount then
+# shown ($0.14, $0.004 and $0.42 after it). No peak hours.
+[deepinfra."deepseek-ai/DeepSeek-V4.1-Flash"]
+input = 0.20
+cache_read = 0.006
+output = 0.60

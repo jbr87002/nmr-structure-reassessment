@@ -1,0 +1,363 @@
+# Agent setups. Each run uses exactly one of these.
+#
+# harness   "claude-code" or "codex"
+# model     model identifier passed to the harness
+# effort    reasoning effort
+# provider  selects the network allowlist and the credentials passed in
+# timeout_minutes  wall-clock limit for a single run (24 hours)
+#
+# Optional settings (see src/reassess/setups.py):
+# image         sandbox image, if not the shared reassess-sandbox:latest
+# instructions  standing-instructions file in prompts/, if not instructions.md
+# templates     task template per condition, replacing the default ones
+# nmr_data      "1d", "13c", "1h", "noisy" or "very_noisy": a variant of the NMR data
+
+# ---------------------------------------------------------------------------
+# Shared image (Claude Code 2.1.284, Codex 0.156.0)
+# ---------------------------------------------------------------------------
+[claude-opus]
+harness = "claude-code"
+model = "claude-opus-5-5"
+effort = "high"
+provider = "anthropic"
+timeout_minutes = 1440
+
+[claude-opus-medium]
+harness = "claude-code"
+model = "claude-opus-5-5"
+effort = "medium"
+provider = "anthropic"
+timeout_minutes = 1440
+
+[claude-opus-low]
+harness = "claude-code"
+model = "claude-opus-5-5"
+effort = "low"
+provider = "anthropic"
+timeout_minutes = 1440
+
+[claude-sonnet]
+harness = "claude-code"
+model = "claude-sonnet-5-5"
+effort = "high"
+provider = "anthropic"
+timeout_minutes = 1440
+
+[claude-sonnet-medium]
+harness = "claude-code"
+model = "claude-sonnet-5-5"
+effort = "medium"
+provider = "anthropic"
+timeout_minutes = 1440
+
+[claude-sonnet-low]
+harness = "claude-code"
+model = "claude-sonnet-5-5"
+effort = "low"
+provider = "anthropic"
+timeout_minutes = 1440
+
+[gpt-6-sol]
+harness = "codex"
+model = "gpt-6-sol"
+effort = "high"
+provider = "openai"
+timeout_minutes = 1440
+
+[gpt6-luna-low]
+harness = "codex"
+model = "gpt-6-luna"
+effort = "low"
+provider = "openai"
+timeout_minutes = 1440
+
+[gpt6-luna-medium]
+harness = "codex"
+model = "gpt-6-luna"
+effort = "medium"
+provider = "openai"
+timeout_minutes = 1440
+
+[gpt6-luna-high]
+harness = "codex"
+model = "gpt-6-luna"
+effort = "high"
+provider = "openai"
+timeout_minutes = 1440
+
+[gpt6-luna-xhigh]
+harness = "codex"
+model = "gpt-6-luna"
+effort = "xhigh"
+provider = "openai"
+timeout_minutes = 1440
+
+[gpt6-luna-max]
+harness = "codex"
+model = "gpt-6-luna"
+effort = "max"
+provider = "openai"
+timeout_minutes = 1440
+
+# DeepSeek V4.1 Flash through DeepSeek's API, configured in Codex as in
+# DeepSeek's integration guide (src/reassess/harness.py).
+[deepseek-flash]
+harness = "codex"
+model = "deepseek-flash"
+effort = "high"
+provider = "deepseek"
+timeout_minutes = 1440
+
+# The same model (the original V4.1 Flash release, FP8 as released) served by
+# DeepInfra, used for compounds 29-32 and for the elucidate_formula,
+# check_published and compare runs of compound 18. DeepInfra requests pass
+# through a relay that caps each response at 65,536 output tokens, as DeepSeek's
+# own API does (sandbox/cap_relay.py).
+[deepseek-flash-deepinfra]
+harness = "codex"
+model = "deepseek-ai/DeepSeek-V4.1-Flash"
+effort = "high"
+provider = "deepinfra"
+timeout_minutes = 1440
+
+# ---------------------------------------------------------------------------
+# Claude Haiku 5.5 needs Claude Code 2.1.293: an image identical to the shared
+# one apart from the Claude Code version.
+# ---------------------------------------------------------------------------
+[claude-haiku-low]
+harness = "claude-code"
+model = "claude-haiku-5-5"
+effort = "low"
+provider = "anthropic"
+timeout_minutes = 1440
+image = "reassess-sandbox:claude-2.1.293"
+
+[claude-haiku-medium]
+harness = "claude-code"
+model = "claude-haiku-5-5"
+effort = "medium"
+provider = "anthropic"
+timeout_minutes = 1440
+image = "reassess-sandbox:claude-2.1.293"
+
+[claude-haiku-high]
+harness = "claude-code"
+model = "claude-haiku-5-5"
+effort = "high"
+provider = "anthropic"
+timeout_minutes = 1440
+image = "reassess-sandbox:claude-2.1.293"
+
+[claude-haiku-xhigh]
+harness = "claude-code"
+model = "claude-haiku-5-5"
+effort = "xhigh"
+provider = "anthropic"
+timeout_minutes = 1440
+image = "reassess-sandbox:claude-2.1.293"
+
+[claude-haiku-max]
+harness = "claude-code"
+model = "claude-haiku-5-5"
+effort = "max"
+provider = "anthropic"
+timeout_minutes = 1440
+image = "reassess-sandbox:claude-2.1.293"
+
+# ---------------------------------------------------------------------------
+# GPT-6.1 Sol and GPT-6 Astra need Codex 0.159.0: an image identical to the
+# shared one apart from the Codex version.
+# ---------------------------------------------------------------------------
+[gpt61-sol]
+harness = "codex"
+model = "gpt-6.1-sol"
+effort = "high"
+provider = "openai"
+timeout_minutes = 1440
+image = "reassess-sandbox:codex-0.159.0"
+
+[gpt61-sol-medium]
+harness = "codex"
+model = "gpt-6.1-sol"
+effort = "medium"
+provider = "openai"
+timeout_minutes = 1440
+image = "reassess-sandbox:codex-0.159.0"
+
+[gpt61-sol-low]
+harness = "codex"
+model = "gpt-6.1-sol"
+effort = "low"
+provider = "openai"
+timeout_minutes = 1440
+image = "reassess-sandbox:codex-0.159.0"
+
+[gpt6-astra]
+harness = "codex"
+model = "gpt-6-astra"
+effort = "high"
+provider = "openai"
+timeout_minutes = 1440
+image = "reassess-sandbox:codex-0.159.0"
+
+# ---------------------------------------------------------------------------
+# Ablations. Each differs from its reference setup (gpt61-sol-low, gpt61-sol or
+# claude-opus-low) only in the respects named.
+# ---------------------------------------------------------------------------
+
+# No chemistry tools: an image without RDKit, CSP5, nmr-score or surge
+# (sandbox/Dockerfile.notools), with the standing instructions minus the tools
+# they describe. Also used for the knowledge check (recall).
+[gpt61-sol-low-notools]
+harness = "codex"
+model = "gpt-6.1-sol"
+effort = "low"
+provider = "openai"
+timeout_minutes = 1440
+image = "reassess-sandbox:codex-0.159.0-notools"
+instructions = "instructions_notools.md"
+
+[gpt61-sol-notools]
+harness = "codex"
+model = "gpt-6.1-sol"
+effort = "high"
+provider = "openai"
+timeout_minutes = 1440
+image = "reassess-sandbox:codex-0.159.0-notools"
+instructions = "instructions_notools.md"
+
+# Claude Opus 5.5 at low effort in the same no-tools image, with the no-tools
+# instructions (compare claude-opus-low).
+[claude-opus-low-notools]
+harness = "claude-code"
+model = "claude-opus-5-5"
+effort = "low"
+provider = "anthropic"
+timeout_minutes = 1440
+image = "reassess-sandbox:codex-0.159.0-notools"
+instructions = "instructions_notools.md"
+
+# Without CSP5 and nmr-score; RDKit and surge remain (sandbox/Dockerfile.nocsp5).
+[gpt61-sol-low-nocsp5]
+harness = "codex"
+model = "gpt-6.1-sol"
+effort = "low"
+provider = "openai"
+timeout_minutes = 1440
+image = "reassess-sandbox:codex-0.159.0-nocsp5"
+instructions = "instructions_nocsp5.md"
+
+[gpt61-sol-nocsp5]
+harness = "codex"
+model = "gpt-6.1-sol"
+effort = "high"
+provider = "openai"
+timeout_minutes = 1440
+image = "reassess-sandbox:codex-0.159.0-nocsp5"
+instructions = "instructions_nocsp5.md"
+
+# Without the 2D correlations (HSQC, HMBC, COSY) in task.md and data.json.
+[gpt61-sol-low-no2d]
+harness = "codex"
+model = "gpt-6.1-sol"
+effort = "low"
+provider = "openai"
+timeout_minutes = 1440
+image = "reassess-sandbox:codex-0.159.0"
+nmr_data = "1d"
+
+[gpt61-sol-no2d]
+harness = "codex"
+model = "gpt-6.1-sol"
+effort = "high"
+provider = "openai"
+timeout_minutes = 1440
+image = "reassess-sandbox:codex-0.159.0"
+nmr_data = "1d"
+
+# Without CSP5 and without the 2D correlations, completing a 2x2 design over
+# CSP5 and the 2D data at each effort level.
+[gpt61-sol-low-nocsp5-no2d]
+harness = "codex"
+model = "gpt-6.1-sol"
+effort = "low"
+provider = "openai"
+timeout_minutes = 1440
+image = "reassess-sandbox:codex-0.159.0-nocsp5"
+instructions = "instructions_nocsp5.md"
+nmr_data = "1d"
+
+[gpt61-sol-nocsp5-no2d]
+harness = "codex"
+model = "gpt-6.1-sol"
+effort = "high"
+provider = "openai"
+timeout_minutes = 1440
+image = "reassess-sandbox:codex-0.159.0-nocsp5"
+instructions = "instructions_nocsp5.md"
+nmr_data = "1d"
+
+# A single nucleus, without CSP5 and without 2D data (compare
+# gpt61-sol-low-nocsp5-no2d, which has both nuclei).
+[gpt61-sol-low-nocsp5-13c]
+harness = "codex"
+model = "gpt-6.1-sol"
+effort = "low"
+provider = "openai"
+timeout_minutes = 1440
+image = "reassess-sandbox:codex-0.159.0-nocsp5"
+instructions = "instructions_nocsp5.md"
+nmr_data = "13c"
+
+[gpt61-sol-low-nocsp5-1h]
+harness = "codex"
+model = "gpt-6.1-sol"
+effort = "low"
+provider = "openai"
+timeout_minutes = 1440
+image = "reassess-sandbox:codex-0.159.0-nocsp5"
+instructions = "instructions_nocsp5.md"
+nmr_data = "1h"
+
+# Checking conditions with candidate A introduced as published in a
+# peer-reviewed journal, in both arms.
+[gpt61-sol-low-authority]
+harness = "codex"
+model = "gpt-6.1-sol"
+effort = "low"
+provider = "openai"
+timeout_minutes = 1440
+image = "reassess-sandbox:codex-0.159.0"
+templates = { check_published = "task_check_authority.md", check_proposed = "task_check_authority.md" }
+
+# Priming: both checking arms say that suggested structures are often wrong.
+[gpt61-sol-low-primed]
+harness = "codex"
+model = "gpt-6.1-sol"
+effort = "low"
+provider = "openai"
+timeout_minutes = 1440
+image = "reassess-sandbox:codex-0.159.0"
+templates = { check_published = "task_check_primed.md", check_proposed = "task_check_primed.md" }
+
+# Noisy data with all tools: shifts perturbed (sd 0.4 ppm 13C, 0.03 ppm 1H) and
+# one 13C and one 1H peak dropped.
+[gpt61-sol-low-noisy]
+harness = "codex"
+model = "gpt-6.1-sol"
+effort = "low"
+provider = "openai"
+timeout_minutes = 1440
+image = "reassess-sandbox:codex-0.159.0"
+nmr_data = "noisy"
+
+# Very noisy data with all tools: shifts perturbed (sd 1.5 ppm 13C, 0.1 ppm 1H),
+# 15% of each 1D list (at least two peaks) and of each 2D list dropped.
+[gpt61-sol-low-verynoisy]
+harness = "codex"
+model = "gpt-6.1-sol"
+effort = "low"
+provider = "openai"
+timeout_minutes = 1440
+image = "reassess-sandbox:codex-0.159.0"
+nmr_data = "very_noisy"

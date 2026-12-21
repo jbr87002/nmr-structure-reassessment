@@ -1,0 +1,338 @@
+{
+  "case01": [
+    {
+      "smiles": "CC=C(C)CCC(=O)C(C)C(=O)c1c(O)cc(C)c2[nH]c(=O)sc12",
+      "runs": 9,
+      "setups": 8
+    },
+    {
+      "smiles": "CC=C(C)CCC(=O)C(C)C(=O)c1c(O)cc(C)c2oc(O)nc12",
+      "runs": 6,
+      "setups": 5
+    }
+  ],
+  "case03": [
+    {
+      "smiles": "NCc1ccc(C=O)[nH]1",
+      "runs": 3,
+      "setups": 2
+    },
+    {
+      "smiles": "Nc1ccc(CO)cn1",
+      "runs": 1,
+      "setups": 1
+    }
+  ],
+  "case04": [
+    {
+      "smiles": "CCC1(O)NC2CC3(C(=O)N(OC)c4ccccc43)C3OCC2C1C3O",
+      "runs": 5,
+      "setups": 4
+    },
+    {
+      "smiles": "CCC12OC(=O)CC3C1[N+]1([O-])CCC(O2)C32c3ccccc3N(OC)C21",
+      "runs": 4,
+      "setups": 2
+    }
+  ],
+  "case05": [
+    {
+      "smiles": "C=C1CCC(O)C(C)=CCC(C(C)C)=CC1O",
+      "runs": 31,
+      "setups": 13
+    },
+    {
+      "smiles": "C=C1CCC2OOC1C=C(C(C)C)CC=C2C",
+      "runs": 2,
+      "setups": 2
+    }
+  ],
+  "case06": [
+    {
+      "smiles": "COC1=CC(=O)OCc2cocc21",
+      "runs": 48,
+      "setups": 14
+    },
+    {
+      "smiles": "COc1cc2c(cc1O)C(=O)OC2",
+      "runs": 3,
+      "setups": 3
+    }
+  ],
+  "case07": [
+    {
+      "smiles": "COc1cc(-c2ccc(O)c(OC)c2)ccc1O",
+      "runs": 11,
+      "setups": 8
+    },
+    {
+      "smiles": "COc1csc2ccc(O)c([N+](=O)[O-])c12",
+      "runs": 6,
+      "setups": 4
+    }
+  ],
+  "case08": [
+    {
+      "smiles": "O=C(O)c1cc2c(c(O)c1O)OC(c1ccc(O)cc1)C2CO",
+      "runs": 5,
+      "setups": 1
+    },
+    {
+      "smiles": "O=C(OC(CO)Cc1ccc(O)cc1)c1cc(O)c(O)c(O)c1",
+      "runs": 4,
+      "setups": 4
+    }
+  ],
+  "case09": [
+    {
+      "smiles": "CC(C)(O)c1[nH]c2ccccc2c1CCO",
+      "runs": 7,
+      "setups": 4
+    },
+    {
+      "smiles": "CC(C)(CCO)Oc1c[nH]c2ccccc12",
+      "runs": 1,
+      "setups": 1
+    }
+  ],
+  "case10": [
+    {
+      "smiles": "CC=Cc1cc(OC)c2c(c1)C(CO)C(c1ccc(OC)c(O)c1)O2",
+      "runs": 13,
+      "setups": 8
+    },
+    {
+      "smiles": "C/C=C/c1cc(OC)c2c(c1)OC[C@@H](c1ccc(OC)c(OC)c1)O2",
+      "runs": 1,
+      "setups": 1
+    }
+  ],
+  "case12": [
+    {
+      "smiles": "CCOC1C(CCO)=C(C)C(C)(C)CC1O",
+      "runs": 17,
+      "setups": 7
+    },
+    {
+      "smiles": "CCOC1CC(CO)=C(C)C(C)(C)CC1O",
+      "runs": 8,
+      "setups": 4
+    }
+  ],
+  "case13": [
+    {
+      "smiles": "CC1(C)CCC2C(O)C1CCC(=O)C2(O)C(C)(C)O",
+      "runs": 9,
+      "setups": 4
+    },
+    {
+      "smiles": "CC(C)(O)C1C(O)C2CCC1(C)C(=O)CCC2(C)O",
+      "runs": 8,
+      "setups": 6
+    }
+  ],
+  "case14": [
+    {
+      "smiles": "C=C1CC2OC(=O)C(C)C2C(CC(=O)O)(C(=O)OC)C1CCC(C)=CC(=O)O",
+      "runs": 22,
+      "setups": 10
+    },
+    {
+      "smiles": "C=C1CC2OC(=O)C(C)C2C(CC(=O)O)C1CC/C(C)=C/C(=O)OC",
+      "runs": 5,
+      "setups": 5
+    }
+  ],
+  "case15": [
+    {
+      "smiles": "CC#CCc1cc(=O)oc2ccccc12",
+      "runs": 4,
+      "setups": 3
+    },
+    {
+      "smiles": "CC#CCc1c(O)c2ccccc2oc1=O",
+      "runs": 2,
+      "setups": 2
+    }
+  ],
+  "case16": [
+    {
+      "smiles": "O=C(O)C1(CO)CCCN1",
+      "runs": 6,
+      "setups": 2
+    },
+    {
+      "smiles": "O=C(O)C1CC(O)(CO)CN1",
+      "runs": 1,
+      "setups": 1
+    }
+  ],
+  "case17": [
+    {
+      "smiles": "CC(=O)OC(CC=C(C)C)c1coc(C(C)=O)c1",
+      "runs": 54,
+      "setups": 15
+    },
+    {
+      "smiles": "CC(=O)OC(CC=C(C)C)c1coc(C(C)=O)cc1=O",
+      "runs": 5,
+      "setups": 3
+    }
+  ],
+  "case18": [
+    {
+      "smiles": "CC1(O)C=C(CS)C(=O)C(C(C)(C)C)=C1",
+      "runs": 5,
+      "setups": 4
+    },
+    {
+      "smiles": "CC1(O)C=C(C(C)(C)C)C(=O)C=CC1",
+      "runs": 2,
+      "setups": 2
+    }
+  ],
+  "case19": [
+    {
+      "smiles": "O=C1OC2CC1(O)CC(O)C2O",
+      "runs": 7,
+      "setups": 6
+    },
+    {
+      "smiles": "O=C(O)C12CC(O)C(O1)C(O)C2",
+      "runs": 4,
+      "setups": 3
+    }
+  ],
+  "case20": [
+    {
+      "smiles": "O=c1[nH]cc(CO)c(=O)[nH]1",
+      "runs": 1,
+      "setups": 1
+    },
+    {
+      "smiles": "O=c1cc(O)c(CO)co1",
+      "runs": 1,
+      "setups": 1
+    }
+  ],
+  "case21": [
+    {
+      "smiles": "Cc1cc2c(cc1O)C(C(C)C)=CC(=O)C2(C)O",
+      "runs": 15,
+      "setups": 8
+    },
+    {
+      "smiles": "Cc1cc(O)c(C(C)(O)C(=O)C=CC(C)C)cc1O",
+      "runs": 2,
+      "setups": 2
+    }
+  ],
+  "case22": [
+    {
+      "smiles": "COc1ccc(O)c(CCC(O)c2ccc(O)cc2)c1",
+      "runs": 2,
+      "setups": 2
+    },
+    {
+      "smiles": "COc1cccc(CCC(O)c2ccc(O)cc2)c1O",
+      "runs": 2,
+      "setups": 2
+    }
+  ],
+  "case23": [
+    {
+      "smiles": "COc1cc(C)c(C(C)=O)c2oc3c(C(C)=O)c(C)cc(OC)c3c12",
+      "runs": 25,
+      "setups": 12
+    },
+    {
+      "smiles": "COc1cc(C)c([N+](=O)[O-])c(O)c1C(C)=O",
+      "runs": 10,
+      "setups": 9
+    }
+  ],
+  "case24": [
+    {
+      "smiles": "COc1ccc2c(c1)c(=O)[nH]c1ccccc12",
+      "runs": 10,
+      "setups": 6
+    },
+    {
+      "smiles": "COc1ccc2[nH]c3ccccc3c2c1",
+      "runs": 8,
+      "setups": 6
+    }
+  ],
+  "case25": [
+    {
+      "smiles": "Cc1nc2c3ccccc3nc-2n2c1C(=O)c1ccccc1-2",
+      "runs": 9,
+      "setups": 6
+    },
+    {
+      "smiles": "Cc1c2c(nc3nc4ccccc4n13)-c1ccccc1C2=O",
+      "runs": 7,
+      "setups": 5
+    }
+  ],
+  "case26": [
+    {
+      "smiles": "COC1=C(C(=O)O)CC(C)(O)C1=O",
+      "runs": 4,
+      "setups": 2
+    },
+    {
+      "smiles": "COC1=C(O)C(=O)C(=O)CC1(C)O",
+      "runs": 4,
+      "setups": 2
+    }
+  ],
+  "case27": [
+    {
+      "smiles": "COC(=O)C(C)n1ccc(C)c1C(C)=O",
+      "runs": 23,
+      "setups": 7
+    },
+    {
+      "smiles": "COC(=O)C(C)n1c(C)ccc1C(C)=O",
+      "runs": 6,
+      "setups": 4
+    }
+  ],
+  "case28": [
+    {
+      "smiles": "CC1=CC(O)C(O)C(C=O)=CC(C)(C)CC(=O)CC1",
+      "runs": 6,
+      "setups": 5
+    },
+    {
+      "smiles": "CC1=CC(O)C(O)C(C=O)=CC(C)(C)CCC(=O)C1",
+      "runs": 6,
+      "setups": 4
+    }
+  ],
+  "case29": [
+    {
+      "smiles": "COc1c2c(cc3c(=O)n(C)c4c5cc6c(cc5ccc4c13)OCO6)OCO2",
+      "runs": 11,
+      "setups": 6
+    },
+    {
+      "smiles": "COc1c2c(cc3ccc4c(=O)n(C)c5cc6c(cc5c4c13)OCO6)OCO2",
+      "runs": 3,
+      "setups": 2
+    }
+  ],
+  "case30": [
+    {
+      "smiles": "C=C1C(=O)N2CCC(C(=O)OC)c3[nH]c4ccccc4c3CC2C1C(C)O",
+      "runs": 5,
+      "setups": 4
+    },
+    {
+      "smiles": "COC(=O)C1CN2CC=CC(C(C)O)C(Cc3c1[nH]c1ccccc31)C2=O",
+      "runs": 5,
+      "setups": 3
+    }
+  ]
+}
